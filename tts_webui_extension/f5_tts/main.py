@@ -3,6 +3,10 @@ import gradio as gr
 
 def extension__tts_generation_webui():
     f5_tts_ui()
+    from .openai_api_adapter import register
+
+    register()
+
     return {
         "package_name": "extension_f5_tts",
         "name": "F5-TTS",
