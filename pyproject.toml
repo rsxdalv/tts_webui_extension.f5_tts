@@ -17,7 +17,7 @@ classifiers = [
 ]
 dependencies = [
     "gradio",
-    "f5_tts @ git+https://github.com/SWivid/F5-TTS@main",
+    "f5_tts @ git+https://github.com/SWivid/F5-TTS@1.1.10",
 ]
 
 [project.urls]
